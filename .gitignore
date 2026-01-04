@@ -1,0 +1,49 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Node / React
+node_modules/
+build/
+coverage/
+.pnp/
+.pnp.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+.pytest_cache/
+.mypy_cache/
+ruff_cache/
+*.egg-info/
+dist/
+*.egg
+
+# Environments & secrets
+.env
+.env.*
+.envrc
+.venv/
+venv/
+env/
+
+# IDE / tooling
+.vscode/
+.idea/
+
+# Runtime data
+*.log
+*.pid
+*.pid.lock
+db/
+tmp/
+
+# Docker
+*.swp
+*.swo

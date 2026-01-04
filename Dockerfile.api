@@ -1,0 +1,16 @@
+FROM python:3.8
+
+WORKDIR /src
+
+RUN apt-get update && apt-get install -y \
+    curl git nano \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY src/requirements.txt /src/requirements.txt
+RUN pip install -r /src/requirements.txt
+
+COPY src/rest /src/rest
+
+EXPOSE 8000
+
+ENV ENV_TYPE=staging
